@@ -1,0 +1,46 @@
+
+body {
+    font-family: Arial;
+    margin: 0;
+    background-color:#f2f2f2;
+    text-align: center;
+}
+header {
+    background-color:pink;
+    color: white;
+    padding: 20px;
+}
+section {
+    background-color: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+}
+h2 {
+    color: pink;
+}
+img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+}
+footer {
+    background-color: pink;
+    color: white;
+    padding: 15px;
+}
+@media screen and (max-width: 768px) {
+    body {
+        background-color: pink;
+    }
+}
+@media screen and (max-width: 480px) {
+    body {
+        background-color: blanchedalmond;
+    }
+
+    .container {
+        font-size: 14px;
+        margin: 10px;
+    }
+}
