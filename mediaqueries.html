@@ -1,0 +1,53 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Media Query Example</title>
+    <link rel="stylesheet" href="media.css">
+</head>
+<body>
+
+    <h1>Media Queries</h1>
+
+    <div class="container">
+        <h2>Responsive Web Design</h2>
+        <p>This webpage changes its bg color and font size based on screen width.</p>
+    </div>
+</body>
+</html>
+
+
+
+<style>
+body {
+    background-color: lightblue;
+    font-family: Arial;
+    text-align: center;
+}
+.container {
+    background-color:lavender;
+    padding: 30px;
+    margin: 30px;
+    font-size: 20px;
+}
+@media screen and (max-width: 768px) {
+    body {
+        background-color: pink;
+    }
+    .container {
+        font-size: 18px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    body {
+        background-color: blanchedalmond;
+    }
+
+    .container {
+        font-size: 14px;
+        margin: 10px;
+    }
+}
+</style>
